@@ -1,0 +1,8 @@
+# Scientific + deep-learning stack for the AC-PINN project.
+# Install torch matching your CUDA (see WSL_SETUP.md); CPU build also works.
+numpy>=1.24,<2.0
+scipy
+matplotlib
+pandas
+sympy
+torch>=2.0

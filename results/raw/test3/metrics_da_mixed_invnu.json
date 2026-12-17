@@ -1,0 +1,14 @@
+{
+  "sensor_region": "mixed",
+  "n_sensors": 300,
+  "n_obs": 30000,
+  "pinn_strouhal": 0.20151515151514082,
+  "fem_strouhal": 0.1764602082230457,
+  "wake_v_rms": 0.20744408667087555,
+  "field_rel_l2": 0.0699236260687836,
+  "sheds": true,
+  "infer_nu": true,
+  "nu_true": 0.01,
+  "nu_recovered": 0.0059664566069841385,
+  "train_time_s": 6480.208302021027
+}

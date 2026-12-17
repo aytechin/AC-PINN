@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.bak
+*.log
+paper/figures/
+results/raw/test3/fem_reference*.npz
+results/raw/revision_logs/
+.ipynb_checkpoints/

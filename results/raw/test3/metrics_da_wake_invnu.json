@@ -1,0 +1,14 @@
+{
+  "sensor_region": "wake",
+  "n_sensors": 300,
+  "n_obs": 30000,
+  "pinn_strouhal": 0.20151515151514082,
+  "fem_strouhal": 0.1764602082230457,
+  "wake_v_rms": 0.20328989624977112,
+  "field_rel_l2": 0.08551434205442672,
+  "sheds": true,
+  "infer_nu": true,
+  "nu_true": 0.01,
+  "nu_recovered": 0.0011976235546171665,
+  "train_time_s": 6503.606440782547
+}

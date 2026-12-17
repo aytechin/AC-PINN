@@ -1,0 +1,17 @@
+{
+  "Re": 100.0,
+  "nu": 0.01,
+  "centerline_u_relL2": 0.11860277050244833,
+  "train_time_s": 3057.9986515045166,
+  "config": {
+    "quick": false,
+    "Re": 100.0,
+    "t_max": 8.0,
+    "eps": 0.001,
+    "epochs_per_stage": 8000,
+    "n_stages": 4,
+    "width": 128,
+    "depth": 6,
+    "fourier": false
+  }
+}

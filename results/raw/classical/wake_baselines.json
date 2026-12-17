@@ -1,0 +1,74 @@
+{
+  "rows": [
+    {
+      "method": "interp-linear",
+      "n_sensors": 150,
+      "rel_l2": 0.2153277545279118,
+      "div_rms": 0.24784812158153272
+    },
+    {
+      "method": "interp-rbf",
+      "n_sensors": 150,
+      "rel_l2": 0.23630612992450295,
+      "div_rms": 0.17134638356018578
+    },
+    {
+      "method": "gappy-POD-oracle",
+      "n_sensors": 150,
+      "modes": 20,
+      "rel_l2": 0.00056664829649042,
+      "div_rms": 0.05682800037444878
+    },
+    {
+      "method": "gappy-POD-split",
+      "n_sensors": 150,
+      "modes": 20,
+      "rel_l2": 0.0008118338446838929,
+      "div_rms": 0.05682785665902823
+    },
+    {
+      "method": "interp-linear",
+      "n_sensors": 300,
+      "rel_l2": 0.19668723370982155,
+      "div_rms": 0.24589032711455344
+    },
+    {
+      "method": "interp-rbf",
+      "n_sensors": 300,
+      "rel_l2": 0.19607414577059384,
+      "div_rms": 0.18231287414896188
+    },
+    {
+      "method": "gappy-POD-oracle",
+      "n_sensors": 300,
+      "modes": 20,
+      "rel_l2": 0.0005140952835268513,
+      "div_rms": 0.056831439787128235
+    },
+    {
+      "method": "gappy-POD-split",
+      "n_sensors": 300,
+      "modes": 20,
+      "rel_l2": 0.0007913659853655405,
+      "div_rms": 0.0568336393447714
+    },
+    {
+      "method": "FEM reference",
+      "n_sensors": null,
+      "rel_l2": 0.0,
+      "div_rms": 0.05469387200509995
+    }
+  ],
+  "config": {
+    "fem": "results/raw/test3/fem_reference.npz",
+    "n_sensors": [
+      150,
+      300
+    ],
+    "modes": 20,
+    "seed": 0,
+    "n_times": 8,
+    "noise": 0.0,
+    "tag": ""
+  }
+}

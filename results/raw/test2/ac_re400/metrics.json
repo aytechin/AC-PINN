@@ -1,0 +1,21 @@
+{
+  "Re": 400.0,
+  "nu": 0.0025,
+  "centerline_u_relL2": 0.35183908713405504,
+  "train_time_s": 7288.703360080719,
+  "config": {
+    "quick": false,
+    "Re": 400.0,
+    "t_max": 30.0,
+    "eps": 0.001,
+    "epochs_per_stage": 8000,
+    "n_stages": 4,
+    "width": 128,
+    "depth": 6,
+    "fourier": false,
+    "adaptive": false,
+    "no_continuation": false,
+    "seed": 0,
+    "tag": "ac_re400"
+  }
+}
